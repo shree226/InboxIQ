@@ -1,0 +1,24 @@
+# Secrets - never commit these
+.env
+credentials.json
+client_secret*.json
+token.json
+.streamlit/secrets.toml
+data/secret.key
+
+# Local databases with personal email data
+data/*.db
+data/*.sqlite3
+db/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

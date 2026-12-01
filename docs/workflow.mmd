@@ -1,0 +1,24 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	analyze_email(analyze_email)
+	write_draft(write_draft)
+	proofread_draft(proofread_draft)
+	add_signature(add_signature)
+	__end__([<p>__end__</p>]):::last
+	__start__ -. &nbsp;done&nbsp; .-> __end__;
+	__start__ -. &nbsp;analyze&nbsp; .-> analyze_email;
+	__start__ -. &nbsp;draft&nbsp; .-> write_draft;
+	analyze_email -. &nbsp;done&nbsp; .-> __end__;
+	analyze_email -. &nbsp;draft&nbsp; .-> write_draft;
+	proofread_draft -. &nbsp;finalize&nbsp; .-> add_signature;
+	proofread_draft -. &nbsp;rewrite&nbsp; .-> write_draft;
+	write_draft --> proofread_draft;
+	add_signature --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

@@ -1,0 +1,26 @@
+# AI workflow
+langchain-core==1.8.5
+langgraph==1.2.24
+langchain-groq==1.2.1
+
+# Gmail + Google sign-in
+google-api-python-client==2.202.0
+google-auth-oauthlib==1.5.0
+google-auth-httplib2==0.4.4
+beautifulsoup4==4.15.0
+
+# Database + security
+SQLAlchemy==2.1.9
+psycopg[binary]==3.3.9
+cryptography==50.0.2
+
+# App / utilities
+streamlit==1.67.0
+python-dotenv==1.2.4
+colorama==0.4.6
+
+# Optional REST API (scripts/deploy_api.py)
+fastapi==0.165.0
+uvicorn==0.55.0
+langserve==0.3.3
+sse-starlette==3.7.1
